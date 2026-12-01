@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:020111,45:1B1464,100:5B21B6&text=Morm%20Puthtik&fontColor=E0E7FF&fontSize=58&fontAlignY=38&desc=Exploring%20the%20universe%20of%20code%20%26%20data&descColor=A78BFA&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Morm Puthtik header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:020111,45:1B1464,100:5B21B6&text=Morm%20Puthtik&fontColor=E0E7FF&fontSize=58&fontAlignY=38&desc=Exploring%20the%20universe%20of%20code%20and%20data&descColor=A78BFA&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Morm Puthtik header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=%F0%9F%9A%80+Freelancer+%7C+Phnom+Penh%2C+Cambodia;%F0%9F%AA%90+Building+things+with+Python%2C+Java+%26+Web;%E2%AD%90+Learning+something+new+every+orbit" alt="Typing animation" />
 
